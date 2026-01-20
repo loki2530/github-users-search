@@ -1,11 +1,10 @@
-
 $bg-color: #f4f6f8;
 $white: #ffffff;
 $primary: #0969da;
 $text-dark: #24292f;
 $text-light: #57606a;
 $border: #d0d7de;
-
+$error: #cf222e;
 
 * {
   margin: 0;
@@ -20,12 +19,16 @@ body {
   padding: 20px;
 }
 
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
 
 input[type="text"] {
   width: 100%;
   max-width: 420px;
   padding: 12px 14px;
-  margin: 0 auto 24px;
+  margin: 0 auto 32px;
   display: block;
   font-size: 16px;
   border: 1px solid $border;
@@ -38,7 +41,6 @@ input[type="text"] {
     box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.15);
   }
 }
-
 
 .card {
   display: grid;
@@ -94,9 +96,12 @@ input[type="text"] {
   }
 }
 
-
 h2 {
   text-align: center;
   margin-top: 60px;
   color: $text-dark;
+}
+
+.error {
+  color: $error;
 }
