@@ -45,7 +45,7 @@ Clean and maintainable UI styling
 
 🚀 Live Demo
 
-🔗 Live App: https://lnkd.in/g4eWi4h3
+🔗 Live App:https://github-users-search-gules.vercel.app/
 
 🔗 Source Code: https://github.com/loki2530/github-users-search
 
